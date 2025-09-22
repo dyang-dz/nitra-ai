@@ -1,1 +1,74 @@
-// app global css in SCSS form
+@import './quasar.variables.scss';
+
+html, body, #q-app {
+  height: 100%;
+  background: #fff;
+}
+
+.text-xss { font-size: $xss; }
+.text-xs { font-size: $xs; }
+.text-sm { font-size: $sm; }
+.text-md { font-size: $md; }
+.text-lg { font-size: $lg; }
+.text-xl { font-size: $xl; }
+.text-2xl { font-size: $xxl; }
+.text-3xl { font-size: $xxxl; }
+
+.chat-card {
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.08);
+}
+
+.chat-bubble {
+  max-width: 90%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  line-height: 1.5;
+  &.assistant {
+    background: $gray-0;
+    color: $gray-800;
+  }
+  &.user {
+    background: $teal-700;
+    color: #fff;
+    margin-left: auto;
+  }
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.product-card {
+  border: 1px solid $gray-100;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .thumb {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+
+    img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+  }
+  .meta {
+    padding: 10px 12px;
+    .name { font-weight: 600; }
+    .price { color: $teal-700; font-weight: 700; margin-top: 4px; }
+  }
+  .actions {
+    padding: 10px 12px;
+    margin-top: auto;
+  }
+}
